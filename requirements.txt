@@ -1,0 +1,29 @@
+# Flask web framework
+Flask>=3.0.0
+Werkzeug>=3.0.1
+
+# Computer Vision & Image Processing
+opencv-python>=4.8.0
+Pillow>=10.0.0
+scipy>=1.11.0
+
+# Deep Learning (install from PyTorch website for best compatibility)
+# For CPU: pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
+torch>=2.0.0
+torchvision>=0.15.0
+
+# LLM Integration
+requests>=2.31.0
+
+# Scientific Computing
+numpy>=1.24.0
+
+# NOTE: Install these via conda for Windows compatibility:
+# conda install -c conda-forge gdal scikit-image
+
+# Optional: For advanced SAM integration (uncomment if using)
+# segment-anything @ git+https://github.com/facebookresearch/segment-anything.git
+
+# Optional: Alternative LLM libraries
+# transformers>=4.36.0
+# langchain>=0.1.0

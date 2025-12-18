@@ -1,0 +1,6 @@
+@echo off
+echo Starting Flood Protection Structure Delineation Web App...
+echo.
+echo Activating conda environment 'app'...
+call conda run -n app python app.py
+pause
